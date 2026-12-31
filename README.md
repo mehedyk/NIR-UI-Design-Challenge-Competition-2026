@@ -105,4 +105,4 @@ tools/figma-photo-filler/  fills the Figma photo slots
 
 ## Credits and licence
 
-Code is under the [MIT licence](LICENSE). Photos, map data, fonts and the government emblem keep their own terms, listed in [CREDITS.md](CREDITS.md). Thank you to every photographer.
+Code is under the [MIT licence](LICENSE). Photos, map data, fonts and the government emblem keep their own terms, listed in [CREDITS.md](CREDITS.md). Thank you to every photographer and the platforms.
