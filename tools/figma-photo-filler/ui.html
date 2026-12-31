@@ -1,0 +1,5 @@
+<body style="font:14px/1.5 sans-serif;padding:16px"><p>Select every photo in the figma-photos folder.</p><input id="f" type="file" multiple accept="image/png,image/jpeg"><p id="m" role="status"></p>
+<script>
+f.onchange=async()=>{m.textContent='Placing photos…';const out=[];for(const x of f.files)out.push({name:x.name,bytes:Array.from(new Uint8Array(await x.arrayBuffer()))});parent.postMessage({pluginMessage:out},'*')};
+onmessage=e=>m.textContent=e.data.pluginMessage;
+</script></body>
