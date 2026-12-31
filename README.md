@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/banner.svg" alt="Follow the River: a redesign concept for the Bangladesh Tourism Board website" width="100%"></p>
+<p align="center"><img src="docs/banner.jpg" alt="Sajek, Ratargul, the Sundarbans and Cox's Bazar above desktop and phone views of the redesigned homepage" width="100%"></p>
 
 <p align="center">
 <img alt="HTML, CSS and JavaScript" src="https://img.shields.io/badge/HTML_CSS_JS-no_frameworks-0E5A5E">
@@ -13,7 +13,7 @@
 
 <p align="center"><img src="docs/demo.gif" alt="Scrolling from the hills of Sajek to the sea at Cox's Bazar, then through the homepage" width="720"></p>
 
-**Live demo:** add your link here after [deploying](docs/DEPLOY.md) · **Design file:** [Figma](https://www.figma.com/design/J8cb910MUvIH3SXJVtveeG)
+**Live demo:** add your link here after [deploying](docs/DEPLOY.md) · **Design file:** [Figma](https://www.figma.com/design/8hHISxgX6pbvkZXe73KB0c)
 
 ## The idea
 
@@ -102,8 +102,6 @@ tools/figma-photo-filler/  fills the Figma photo slots
 
 - **S. M. Mehedy Kawser:** [GitHub](https://github.com/mehedyk) · [Portfolio](https://mehedy.netlify.app) · [LinkedIn](https://linkedin.com/in/mehedyk)
 - **Most. Rohima Khatun Zisa**
-
-Layout and code were made with AI assistance (Claude).
 
 ## Credits and licence
 
