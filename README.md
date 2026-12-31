@@ -13,7 +13,7 @@
 
 <p align="center"><img src="docs/demo.gif" alt="Scrolling from the hills of Sajek to the sea at Cox's Bazar, then through the homepage" width="720"></p>
 
-**Live demo:** add your link here after [deploying](docs/DEPLOY.md) · **Design file:** [Figma](https://www.figma.com/design/8hHISxgX6pbvkZXe73KB0c)
+**Live demo:** [nir-design-alpha.vercel.app](https://nir-design-alpha.vercel.app/) · **Code:** [GitHub](https://github.com/mehedyk/NIR-UI-Design-Challenge-Competition-2026) · **Design file:** [Figma](https://www.figma.com/design/8hHISxgX6pbvkZXe73KB0c)
 
 ## The idea
 
