@@ -1,0 +1,108 @@
+const I18N={
+gov:['গণপ্রজাতন্ত্রী বাংলাদেশ সরকার','Government of the People\'s Republic of Bangladesh'],
+contrast:['কনট্রাস্ট','Contrast'],still:['অ্যানিমেশন বন্ধ','Stop motion'],moving:['অ্যানিমেশন চালু','Start motion'],read:['পড়ে শোনান','Read aloud'],
+brand:['বাংলাদেশ ট্যুরিজম বোর্ড','Bangladesh Tourism Board'],skip:['মূল অংশে যান','Skip to content'],
+n1:['ঘুরে দেখুন','Explore'],n2:['দরকারি সেবা','Services'],n3:['পর্যটন ব্যবসা','Tourism business'],n4:['নোটিশ','Notices'],menu:['মেনু','Menu'],lang:['ভাষা','Language'],
+h1:['নদীর পথ ধরে বাংলাদেশ','Follow the river through Bangladesh'],lead:['কোথায় যাবেন, কীভাবে যাবেন, কী লাগবে: সব এক জায়গায়।','Where to go, how to get there and what you need, all in one place.'],
+pause:['থামান','Pause'],play:['চালান','Play'],where:['কোথায়?','Where?'],whereph:['স্থান, বিভাগ বা সেবা','Place, division or service'],when:['কখন?','When?'],days:['কত দিন?','How long?'],find:['খুঁজুন','Search'],none:['কিছু পাওয়া যায়নি। অন্য নামে খুঁজুন, যেমন “সুন্দরবন”।','Nothing found. Try another name, such as “Sundarbans”.'],
+doors:['আপনি কেন এসেছেন?','What brings you here?'],d1:['ঘুরতে চাই','I want to travel'],d1s:['দর্শনীয় স্থান, ভিসা, ট্রাভেল পাস ও আবহাওয়া','Places, visas, travel pass and seasons'],d2:['পর্যটন ব্যবসা করি','I run a tourism business'],d2s:['অপারেটর ও গাইড নিবন্ধন, প্রশিক্ষণ, ফরম','Operator and guide registration, training, forms'],d3:['বোর্ডের তথ্য চাই','I need Board information'],d3s:['নোটিশ, দরপত্র, আইন, কর্মকর্তা, অভিযোগ','Notices, tenders, laws, officers, complaints'],
+svc:['সবচেয়ে দরকারি সেবা','Most-needed services'],
+s1:['সেন্ট মার্টিন ট্রাভেল পাস','Saint Martin\'s travel pass'],s1s:['মৌসুম, সীমা ও জাহাজের টিকিট','Season, limits and ship tickets'],s2:['ভিসা তথ্য','Visa information'],s2s:['ভিসার ধরন ও আগমনী ভিসা','Visa types and visa on arrival'],s3:['প্রত্নস্থলের ই-টিকিট','Heritage e-tickets'],s3s:['লালবাগ কেল্লা, ষাট গম্বুজ মসজিদ','Lalbagh Fort, Sixty Dome Mosque'],s4:['নিবন্ধিত গাইড ও অপারেটর','Registered guides and operators'],s4s:['যাচাই করা তালিকা দেখুন','See the official list'],s5:['পর্যটন মানচিত্র','Tourism map'],s5s:['বিভাগ ধরে স্থান খুঁজুন','Find places by division'],s6:['অভিযোগ জানান','Make a complaint'],s6s:['অনলাইনে অভিযোগ দাখিল','Submit a complaint online'],
+dest:['এবার কোথায় যাবেন?','Where will you go next?'],prev:['আগেরটি','Previous'],next:['পরেরটি','Next'],
+sea:['ছয় ঋতুর ছয় রকম দেশ','Six seasons, six different countries'],
+map:['আট বিভাগ, একটি মানচিত্র','Eight divisions, one map'],mapl:['বিভাগ বাছুন, তারপর স্থান বেছে ছবি দেখুন।','Choose a division, then a place to see its photos.'],mapn:['সরলীকৃত মানচিত্র','Simplified map'],spots:['টি স্থান',' places'],
+gal:['এক দেশে কত রূপ','One country, many faces'],
+stat:['২০২৫ সালে কারা এসেছেন','Who visited in 2025'],st1:['মোট বিদেশি আগমন','total foreign arrivals'],st2:['ভারত থেকে, সবচেয়ে বেশি','from India, the largest group'],st3:['চীন থেকে আগমন বৃদ্ধি','growth in arrivals from China'],stt:['শীর্ষ ১০ দেশ','Top 10 countries'],sts:['সূত্র: বাংলাদেশ পর্যটন বোর্ড ও পুলিশের বিশেষ শাখা, বাংলাদেশ মনিটর। ব্যবসা ও পারিবারিক সফরও এতে অন্তর্ভুক্ত।','Source: Bangladesh Tourism Board and Special Branch figures, via Bangladesh Monitor. Includes business and family visits.'],
+biz:['পর্যটন ব্যবসার জন্য','For tourism businesses'],b1:['ট্যুর অপারেটর নিবন্ধন','Tour operator registration'],b2:['ট্যুর গাইড নিবন্ধন','Tour guide registration'],b3:['প্রশিক্ষণ নিবন্ধন ফরম','Training registration form'],
+not:['নোটিশ','Notices'],t1:['ভ্রমণ','Travel'],t2:['নিয়োগ','Jobs'],t3:['দরপত্র','Tenders'],
+help:['সাহায্য লাগবে?','Need help?'],e1:['জরুরি সেবা','Emergency'],e2:['সরকারি তথ্য','Government information'],e3:['দুর্যোগ বার্তা','Disaster warnings'],
+f1:['যোগাযোগ','Contact'],f1t:['পর্যটন ভবন (৯ম ও ১০ম তলা), ই-৫সি/১\nপশ্চিম আগারগাঁও, ঢাকা ১২০৭\nফোন: +৮৮-০২-৪১০২৪২৩৪','Tourism Bhaban, Levels 9 and 10, E-5C/1\nWest Agargaon, Dhaka 1207\nPhone: +88-02-41024234'],f2:['প্রয়োজনীয়','Useful links'],f2t:['তথ্য অধিকার\nসিটিজেন চার্টার\nঅভিযোগ ও প্রতিকার\nদরপত্র','Right to information\nCitizen charter\nComplaints\nTenders'],f3:['ছবির কৃতিত্ব','Photo credits'],concept:['ডিজাইন প্রস্তাবনা, UI Design Challenge ২০২৬। এটি সরকারি ওয়েবসাইট নয়।','Design proposal, UI Design Challenge 2026. This is not the official website.'],
+home:['হোম','Home'],plead:['জাহাজের টিকিটের সঙ্গেই QR কোডসহ পাস পাবেন। QR কোড ছাড়া টিকিট গ্রহণযোগ্য নয়।','The pass comes with your ship ticket as a QR code. Tickets without a QR code are not accepted.'],pb1:['অনুমোদিত জাহাজের টিকিট','Approved ship tickets'],pb2:['টিকিট যাচাই করুন','Check a ticket'],
+k1:['ভ্রমণ মৌসুম','Season'],k1v:['১ নভেম্বর – ১৫ মার্চ','1 November – 15 March'],k2:['দৈনিক সীমা','Daily limit'],k2v:['৩,৫০০ জন','3,500 people'],k3:['রাতযাপন','Overnight stays'],k3v:['পুরো মৌসুমে অনুমোদিত','Allowed all season'],k4:['যাত্রার ঘাট','Departure jetty'],k4v:['নুনিয়ারছড়া, কক্সবাজার','Nuniarchhara, Cox\'s Bazar'],
+steps:['চার ধাপে যাত্রা','Four steps to the island'],p1:['তারিখ ঠিক করুন','Choose a date'],p1s:['মৌসুমের ভেতরে দিন বাছুন এবং আসন খালি আছে কি না দেখুন।','Pick a day in season and check that seats are available.'],p2:['টিকিট কিনুন','Buy a ticket'],p2s:['শুধু অনুমোদিত জাহাজ বা বিক্রেতার কাছ থেকে কিনুন।','Buy only from an approved ship or seller.'],p3:['QR মিলিয়ে নিন','Check the QR code'],p3s:['টিকিটে নাম, তারিখ ও QR কোড ঠিক আছে কি না দেখুন।','Make sure the name, date and QR code are correct.'],p4:['ঘাটে দেখান','Show it at the jetty'],p4s:['জাহাজে ওঠার আগে টিকিট ও পরিচয়পত্র দেখান।','Show your ticket and ID before boarding.'],
+carry:['সঙ্গে রাখুন','Bring with you'],c1:['QR কোডসহ জাহাজের টিকিট','Ship ticket with QR code'],c2:['জাতীয় পরিচয়পত্র বা পাসপোর্ট','National ID or passport'],c3:['টিকিটের ছাপা কপি','Printed copy of the ticket'],know:['যাওয়ার আগে জানুন','Know before you go'],w1:['QR কোড ছাড়া টিকিট নকল হিসেবে গণ্য হবে','Tickets without a QR code are treated as fake'],w2:['দৈনিক সীমা পূর্ণ হলে টিকিট পাবেন না','No tickets are sold once the daily limit is reached'],w3:['মৌসুমের বাইরে দ্বীপে পর্যটক যাওয়া বন্ধ','The island is closed to tourists out of season'],
+faq:['সাধারণ প্রশ্ন','Common questions'],q1:['পাসের জন্য কি আলাদা আবেদন করতে হয়?','Do I need to apply for the pass separately?'],a1:['না। অনুমোদিত টিকিটের সঙ্গেই QR কোডসহ পাস দেওয়া হয়।','No. It is issued with an approved ticket.'],q2:['রাতে থাকা যাবে?','Can I stay overnight?'],a2:['হ্যাঁ। ২০২৬-২৭ মৌসুমজুড়ে রাতযাপনের অনুমতি আছে।','Yes. Overnight stays are allowed throughout the 2026–27 season.'],q3:['টিকিট আসল কি না কীভাবে বুঝব?','How do I know a ticket is genuine?'],a3:['টিকিটে QR কোড আছে কি না দেখুন এবং শুধু অনুমোদিত বিক্রেতার কাছ থেকে কিনুন।','Look for the QR code and buy only from an approved seller.'],q4:['মৌসুমের বাইরে যাওয়া যাবে?','Can I visit out of season?'],a4:['না। এই মৌসুম ১৫ মার্চ ২০২৭ পর্যন্ত। পরের মৌসুমের তারিখ নোটিশে দেখুন।','No. This season ends on 15 March 2027. Check notices for the next dates.'],
+near:['একই বিভাগে আরও দেখুন','More in this division'],upd:['সর্বশেষ হালনাগাদ: ৩১ ডিসেম্বর ২০২৬','Last updated: 31 December 2026'],
+close:['বন্ধ করুন','Close'],official:['সরকারি সাইটে দেখুন','See the official site'],proto:['এই সেবার আলাদা পেজ এই প্রস্তাবনায় নেই। এখনকার তথ্য পর্যটন বোর্ডের সাইটে পাবেন।','This proposal does not include a separate page for this service. Current information is on the Tourism Board site.'],novoice:['এই ডিভাইসে বাংলা পড়ে শোনানোর কণ্ঠ নেই।','This device has no voice for this language.'],loading:['ছবি আনা হচ্ছে…','Loading photos…'],noph:['ছবি আনা যায়নি। ইন্টারনেট সংযোগ দেখুন।','Photos could not be loaded. Check your connection.']};
+Object.assign(I18N,{"tagc":["ডিজাইন প্রস্তাবনা","Design concept"],"team0":["নকশা","Design team"],"ribbon": ["ডিজাইন প্রস্তাবনা। এটি সরকারি ওয়েবসাইট নয়।", "Design concept. This is not the official website."], "hero2": ["পাহাড়ের মেঘ থেকে সাগরের ঢেউ। কোথায় যাবেন, কীভাবে যাবেন, কী লাগবে: সব এক জায়গায়।", "From clouds in the hills to waves on the shore. Where to go, how to get there and what you need, all in one place."], "jump": ["সরাসরি সেবায় যান", "Go straight to services"], "scenes": ["যাত্রার ধাপ", "Stages of the journey"], "open1": ["মৌসুম চলছে", "In season now"], "open0": ["এখন মৌসুম বন্ধ", "Out of season"], "wildh": ["বনে আপনি অতিথি", "In the forest, you are the guest"], "wild": ["বন্যপ্রাণীকে খাবার দেবেন না, দূর থেকে দেখুন, আর নিজের আবর্জনা সঙ্গে নিয়ে ফিরুন।", "Do not feed wildlife. Watch from a distance, and carry your rubbish home."], "galn": ["ছবিতে ক্লিক করে বড় করে দেখুন", "Select a photo to see it larger"], "k5": ["পরিবেশ ফি", "Conservation fee"], "k5v": ["১০০ টাকা", "Tk 100"], "rules": ["দ্বীপ বাঁচানোর নিয়ম", "Rules that protect the island"], "r1": ["রাতে সৈকতে আলো, উচ্চ শব্দ বা বারবিকিউ নয়", "No beach lights, loud noise or barbecues at night"], "r2": ["প্রবাল, ঝিনুক, কাছিম বা পাখির ক্ষতি নয়", "Do not harm coral, shells, turtles or birds"], "r3": ["কেয়াবনে ঢোকা বা কেয়া ফল সংগ্রহ নয়", "Do not enter the keya forest or collect its fruit"], "r4": ["সৈকতে মোটরসাইকেল বা কোনো যানবাহন নয়", "No motorcycles or other vehicles on the beach"], "credits": ["ছবির কৃতিত্ব", "Photo credits"], "mapcr": ["সীমারেখা: geoBoundaries, CC BY 4.0। সরলীকৃত।", "Boundaries: geoBoundaries, CC BY 4.0. Simplified."], "team": ["এস. এম. মেহেদী কাওছার ও মোছা. রোহিমা খাতুন জিসা", "S. M. Mehedy Kawser and Most. Rohima Khatun Zisa"]});
+const EXTRA={zh:{n1:'探索',n2:'服务',n4:'公告',h1:'沿着河流走进孟加拉国',lead:'去哪里、怎么去、需要准备什么，一站了解。',find:'搜索',doors:'您此行的目的是？',svc:'常用服务',dest:'下一站去哪里？',sea:'六个季节，六种风景',map:'八大专区，一张地图',gal:'一个国家，多种面貌',s1:'圣马丁岛旅行通行证',help:'需要帮助？'},
+ja:{n1:'観光地',n2:'サービス',n4:'お知らせ',h1:'川をたどるバングラデシュの旅',lead:'行き先、行き方、必要なものをひとつの場所で。',find:'検索',doors:'ご用件をお選びください',svc:'よく使われるサービス',dest:'次はどこへ行きますか？',sea:'六つの季節、六つの表情',map:'八つの管区をひとつの地図で',gal:'ひとつの国、さまざまな表情',s1:'セント・マーチン島 旅行パス',help:'お困りですか？'},
+it:{n1:'Esplora',n2:'Servizi',n4:'Avvisi',h1:'Il Bangladesh seguendo il fiume',lead:'Dove andare, come arrivarci e cosa serve, tutto in un unico posto.',find:'Cerca',doors:'Che cosa ti porta qui?',svc:'I servizi più richiesti',dest:'Quale sarà la prossima tappa?',sea:'Sei stagioni, sei paesaggi',map:'Otto divisioni, una mappa',gal:'Un paese, molti volti',s1:'Pass per l’isola di Saint Martin',help:'Serve aiuto?'},
+de:{n1:'Entdecken',n2:'Services',n4:'Hinweise',h1:'Bangladesch dem Fluss entlang',lead:'Wohin, wie und was Sie brauchen, alles an einem Ort.',find:'Suchen',doors:'Was führt Sie hierher?',svc:'Wichtige Services',dest:'Wohin geht es als Nächstes?',sea:'Sechs Jahreszeiten, sechs Landschaften',map:'Acht Regionen, eine Karte',gal:'Ein Land, viele Gesichter',s1:'Reisepass für die Insel Saint Martin',help:'Brauchen Sie Hilfe?'}};
+EXTRA.de.s1='Besucherpass für Saint Martin';
+const DIV=[['rangpur','রংপুর','Rangpur',0,0],['rajshahi','রাজশাহী','Rajshahi',0,1],['mymensingh','ময়মনসিংহ','Mymensingh',1,1],['sylhet','সিলেট','Sylhet',2,1],['dhaka','ঢাকা','Dhaka',1,2],['khulna','খুলনা','Khulna',0,3],['barishal','বরিশাল','Barishal',1,3],['chattogram','চট্টগ্রাম','Chattogram',2,3]];
+// id, division, bn, en, type bn, type en, commons search, art
+const PL=[
+['cox','chattogram','কক্সবাজার','Cox\'s Bazar','সমুদ্রসৈকত','Beach','Cox\'s Bazar sea beach','beach'],
+['sundarbans','khulna','সুন্দরবন','Sundarbans','ম্যানগ্রোভ বন, বিশ্ব ঐতিহ্য','Mangrove forest, World Heritage','Sundarbans Bangladesh forest river','mangrove'],
+['ratargul','sylhet','রাতারগুল','Ratargul','জলাবন','Swamp forest','Ratargul swamp forest','swamp'],
+['martin','chattogram','সেন্ট মার্টিন','Saint Martin\'s Island','প্রবাল দ্বীপ','Coral island','Saint Martin Island Bangladesh beach','island'],
+['sajek','chattogram','সাজেক ভ্যালি','Sajek Valley','পাহাড় ও মেঘ','Hills and clouds','Sajek Valley Rangamati','hills'],
+['sixty','khulna','ষাট গম্বুজ মসজিদ','Sixty Dome Mosque','বিশ্ব ঐতিহ্য','World Heritage','Shat Gambuj Mosque Bagerhat','domes'],
+['paharpur','rajshahi','পাহাড়পুর','Paharpur','বৌদ্ধ বিহার, বিশ্ব ঐতিহ্য','Buddhist monastery, World Heritage','Somapura Mahavihara Paharpur','stupa'],
+['lalbagh','dhaka','লালবাগ কেল্লা','Lalbagh Fort','মোগল স্থাপত্য','Mughal heritage','Lalbagh Fort Dhaka','fort'],
+['ahsan','dhaka','আহসান মঞ্জিল','Ahsan Manzil','প্রাসাদ জাদুঘর','Palace museum','Ahsan Manzil Dhaka','fort'],
+['panam','dhaka','পানাম নগর','Panam City','প্রাচীন নগর','Historic town','Panam City Sonargaon','fort'],
+['savar','dhaka','জাতীয় স্মৃতিসৌধ','National Martyrs\' Memorial','স্মৃতিসৌধ','Monument','National Martyrs Memorial Savar','fort'],
+['sangsad','dhaka','জাতীয় সংসদ ভবন','Jatiya Sangsad Bhaban','আধুনিক স্থাপত্য','Modern architecture','Jatiya Sangsad Bhaban','fort'],
+['nilgiri','chattogram','নীলগিরি','Nilgiri','পাহাড়','Hills','Nilgiri Bandarban','hills'],
+['kaptai','chattogram','কাপ্তাই হ্রদ','Kaptai Lake','হ্রদ','Lake','Kaptai Lake Rangamati','hills'],
+['mainamati','chattogram','ময়নামতি','Mainamati','বৌদ্ধ ঐতিহ্য','Buddhist heritage','Shalban Vihara Mainamati','stupa'],
+['sreemangal','sylhet','শ্রীমঙ্গল','Sreemangal','চা বাগান','Tea gardens','Sreemangal tea garden','hills'],
+['jaflong','sylhet','জাফলং','Jaflong','নদী ও পাহাড়','River and hills','Jaflong Sylhet','hills'],
+['lawachara','sylhet','লাউয়াছড়া','Lawachara','জাতীয় উদ্যান','National park','Lawachara National Park forest','swamp'],
+['tanguar','sylhet','টাঙ্গুয়ার হাওর','Tanguar Haor','জলাভূমি','Wetland','Tanguar Haor','swamp'],
+['lalon','khulna','লালন শাহের মাজার','Lalon Shah\'s shrine','সংস্কৃতি','Culture','Lalon shrine Kushtia','domes'],
+['mahasthan','rajshahi','মহাস্থানগড়','Mahasthangarh','প্রাচীন নগরী','Ancient city','Mahasthangarh Bogra','stupa'],
+['puthia','rajshahi','পুঠিয়া মন্দির','Puthia temples','মন্দির','Temples','Puthia temple Rajshahi','domes'],
+['kusumba','rajshahi','কুসুম্বা মসজিদ','Kusumba Mosque','সুলতানি স্থাপত্য','Sultanate heritage','Kusumba Mosque Naogaon','domes'],
+['kantajew','rangpur','কান্তজিউ মন্দির','Kantajew Temple','টেরাকোটা মন্দির','Terracotta temple','Kantajew Temple Dinajpur','domes'],
+['tajhat','rangpur','তাজহাট জমিদারবাড়ি','Tajhat Palace','প্রাসাদ জাদুঘর','Palace museum','Tajhat Palace Rangpur','fort'],
+['tetulia','rangpur','তেঁতুলিয়া','Tetulia','চা বাগান ও পাহাড়ের দৃশ্য','Tea and mountain views','Tetulia Panchagarh','hills'],
+['kuakata','barishal','কুয়াকাটা','Kuakata','সমুদ্রসৈকত','Beach','Kuakata sea beach','beach'],
+['bhimruli','barishal','ভীমরুলি ভাসমান বাজার','Bhimruli floating market','নদীর জীবন','River life','floating guava market Jhalokati','mangrove'],
+['guthia','barishal','গুঠিয়া মসজিদ','Guthia Mosque','স্থাপত্য','Architecture','Guthia Mosque Barisal','domes'],
+['birishiri','mymensingh','বিরিশিরি','Birishiri','পাহাড় ও নদী','Hills and river','Birishiri Netrokona','hills'],
+['shashi','mymensingh','শশী লজ','Shashi Lodge','প্রাসাদ','Palace','Shashi Lodge Mymensingh','fort'],
+['madhutila','mymensingh','মধুটিলা ইকোপার্ক','Madhutila Eco Park','বন','Forest','Madhutila Eco Park Sherpur','hills']];
+const SEAS=[['গ্রীষ্ম','Summer','বৈশাখ ও জ্যৈষ্ঠ','mid-April to mid-June','গরম বেশি, তাই সকালে বা বিকেলে শহরের ঐতিহ্য ঘুরে দেখুন।','It is hot, so visit city heritage in the morning or late afternoon.','lalbagh',['lalbagh','ahsan','panam']],
+['বর্ষা','Monsoon','আষাঢ় ও শ্রাবণ','mid-June to mid-August','হাওর ও জলাবন পানিতে ভরে ওঠে। নৌকায় ওঠার আগে আবহাওয়ার খবর দেখুন।','Wetlands and swamp forests fill with water. Check the weather before taking a boat.','ratargul',['ratargul','tanguar','jaflong']],
+['শরৎ','Early autumn','ভাদ্র ও আশ্বিন','mid-August to mid-October','আকাশে সাদা মেঘ আর নদীর পাড়ে কাশফুল। পাহাড় তখনও সবুজ।','White clouds, flowering riverbanks and hills that are still green.','greenhills',['sajek','nilgiri','kaptai']],
+['হেমন্ত','Late autumn','কার্তিক ও অগ্রহায়ণ','mid-October to mid-December','ধান কাটার সময়। হালকা ঠান্ডায় প্রত্নস্থল ঘুরতে আরাম।','Harvest time. Mild days make heritage sites comfortable to explore.','vihara',['paharpur','mahasthan','kantajew']],
+['শীত','Winter','পৌষ ও মাঘ','mid-December to mid-February','শুকনো আবহাওয়ায় বন, সৈকত আর দ্বীপ ঘোরা সহজ। আগে থেকে টিকিট করুন।','Dry weather suits forests, beaches and islands. Book ahead.','mist',['sundarbans','martin','cox']],
+['বসন্ত','Spring','ফাল্গুন ও চৈত্র','mid-February to mid-April','শিমুল-পলাশের রং আর উৎসবের সময়। দিন লম্বা হতে থাকে।','Bright blossoms, festivals and longer days.','dusk',['cox','sreemangal','sixty']]];
+const CTY=[['ভারত','India',194609],['যুক্তরাজ্য','United Kingdom',113288],['যুক্তরাষ্ট্র','United States',108182],['কানাডা','Canada',33094],['অস্ট্রেলিয়া','Australia',31182],['ইতালি','Italy',21952],['চীন','China',6808],['জাপান','Japan',6472],['জার্মানি','Germany',5740],['সুইডেন','Sweden',4754]];
+const NOTE=[[['সেন্ট মার্টিন ভ্রমণ মৌসুম','Saint Martin\'s travel season','১ নভেম্বর ২০২৬ থেকে ১৫ মার্চ ২০২৭','1 November 2026 to 15 March 2027'],['দ্বীপে দৈনিক পর্যটকের সীমা','Daily visitor limit on the island','সর্বোচ্চ ৩,৫০০ জন','At most 3,500 people']],
+[['অফিস সহায়ক নিয়োগ: চূড়ান্ত ফল','Office assistant recruitment: final result','২৯ ডিসেম্বর ২০২৬','29 December 2026'],['মৌখিক পরীক্ষার সময়সূচি','Viva voce schedule','৩ থেকে ৭ জানুয়ারি ২০২৭','3 to 7 January 2027']],
+[['চলমান দরপত্র','Current tenders','পর্যটন বোর্ডের সাইটে তালিকা দেখুন','See the list on the Tourism Board site']]];
+
+/* Photos: [width, height, photographer, licence, page, alt bn, alt en] */
+const PX='https://www.pexels.com/photo/',CM='https://commons.wikimedia.org/wiki/File:';
+const PHOTO={
+sajek:[4840,7260,'Kabiur Rahman Riyad','Pexels',PX+'40689949/','সাজেকের মেঘে ঢাকা পাহাড়','Cloud-covered hills in Sajek'],
+rainbow:[6000,4000,'Najmul Hasan Mahedi','Pexels',PX+'2852395/','সাজেকের পাহাড়ে রংধনু','A rainbow over the hills of Sajek'],
+clouds:[3000,4000,'Shaga Tripura','Pexels',PX+'32268738/','মেঘের ওপরে পাহাড়ি ঘর','A hill house above the clouds'],
+ratargul:[4000,3000,'Shahadat Hossain Pranta','Pexels',PX+'38599040/','রাতারগুল জলাবনে নৌকা','A boat in Ratargul swamp forest'],
+sundarbans:[4224,2812,'Bornil Sarker','Pexels',PX+'32775618/','বনের মাঝে নদীতে লঞ্চ','A launch on a forest river'],
+boardwalk:[4096,2730,'Bornil Sarker','Pexels',PX+'32396770/','বনের ভেতর কাঠের পথ','A walkway through the forest'],
+cox:[6144,4608,'Jubayer Ahmed','Pexels',PX+'40230888/','কক্সবাজার সৈকতে রঙিন সাম্পান','Colourful fishing boats on Cox\'s Bazar beach'],
+seasun:[6000,4000,'Saied Shohag','Pexels',PX+'38183292/','সাগরে সূর্যাস্ত','Sunset over the sea'],
+horse:[3240,4050,'Md Rahman Nafizur','Pexels',PX+'33793814/','সৈকতে ঘোড়সওয়ার','A horse rider on the beach'],
+paharpur:[5331,3589,'Md. Ahsanul Haque Nayem','CC BY-SA 4.0',CM+'Aerial_view_of_Somapura_Mahavihara.jpg','আকাশ থেকে পাহাড়পুর বৌদ্ধ বিহার','Paharpur Buddhist monastery from the air'],
+vihara:[4000,2250,'S M Towfiqur Rahaman','Pexels',PX+'35480203/','পাহাড়পুর বৌদ্ধ বিহার','Paharpur Buddhist monastery'],
+lalbagh:[6000,4000,'Khondokar Shaif Hosen','Pexels',PX+'38321911/','লালবাগ কেল্লা ও বাগান','Lalbagh Fort and its garden'],
+martin:[3120,2077,'Wikimedia Commons','',CM+'Alone_in_the_blue.jpg','নীল আকাশের নিচে একলা নৌকা','A lone boat under a blue sky'],
+sixty:[3072,2304,'Wikimedia Commons','',CM+'Shat_Gambuj_Mosque_(11).jpg','ষাট গম্বুজ মসজিদ','Sixty Dome Mosque'],
+sitakunda:[1920,2880,'Shakhawat Shaon','Pexels',PX+'6149680/','সীতাকুণ্ডে নৌকা ও গাঙচিল','A boat and gulls at Sitakunda'],
+sylhet:[3672,4491,'Yeasha Jomader','Pexels',PX+'28081606/','সিলেটে নৌকা থেকে পাহাড়','Hills seen from a boat in Sylhet'],
+rocks:[2888,2080,'Nazmul Hassan','Pexels',PX+'16255657/','কক্সবাজারের পাথুরে সৈকত','A rocky beach in Cox\'s Bazar'],
+deer:[5775,3850,'Rafid','Pexels',PX+'18974570/','বনে চিত্রা হরিণ','Spotted deer in the forest'],
+boats:[8030,4517,'Sarowar Hussain','Pexels',PX+'33977868/','ওপর থেকে ঘাটে বাঁধা নৌকা','Moored boats from above'],
+lakeboat:[5444,3629,'Faisal Mahmud','Pexels',PX+'9729217/','হ্রদে নৌকা','A boat on a lake'],
+greenhills:[6240,4160,'Kabiur Rahman Riyad','Pexels',PX+'40144339/','কুয়াশায় সবুজ পাহাড়','Green hills in mist'],
+mist:[5832,3888,'Mushfiqur Rahman','Pexels',PX+'35488996/','কুয়াশাভেজা বনে কাঠের সেতু','A wooden bridge in a misty forest'],
+dusk:[3144,4712,'Sudden Click','Pexels',PX+'36942362/','সন্ধ্যার সৈকতে মানুষ','People on the beach at dusk'],
+storm:[6016,4000,'Rushow Khan','Pexels',PX+'122107/','ঝড়ের আগে সৈকত','A beach before the storm']};
+const SCENES=[['sajek','পাহাড়ে শুরু','সাজেক','It starts in the hills','Sajek'],['ratargul','জলাবনের ভেতর','রাতারগুল','Through the swamp forest','Ratargul'],['sundarbans','বাদাবন পেরিয়ে','সুন্দরবন','Past the mangroves','Sundarbans'],['cox','সাগরে মিশে','কক্সবাজার','And into the sea','Cox\'s Bazar']];
+const GALLERY=['clouds','boats','sitakunda','seasun','horse','boardwalk','sylhet','rainbow','lakeboat','dusk','storm','rocks'];
+const LEAD={rangpur:null,rajshahi:'paharpur',mymensingh:null,sylhet:'sylhet',dhaka:'lalbagh',khulna:'sixty',barishal:null,chattogram:'cox'};
